@@ -4,7 +4,7 @@
   "versionName": "27.78",
   "size": 5487084,
   "sha256": "1545573ea914d1488f5f07461f0a4c4dded283770f46d638b9ecca115f98e568",
-  "note": "推送更新功能，这是测试数据，期待成功！",
-  "time": 1798180237717,
-  "apkUrl": "https://raw.githubusercontent.com/dhgdt/familytv-update/main/familytv.apk"
+  "note": "隐藏升级推送、局域网发现、手动检查更新、更新弹窗优化",
+  "time": 1798180683000,
+  "apkUrl": "https://cdn.jsdelivr.net/gh/dhgdt/familytv-update@main/familytv.apk"
 }
