@@ -1,10 +1,10 @@
 {
   "has": true,
-  "versionCode": 122,
-  "versionName": "27.84",
-  "size": 5491832,
-  "sha256": "ed19e2221a00dbca2256630d24fc9aae6a96b87c482e6e927c28a8cc49db6112",
-  "note": "更新推送问题，丁辉制作",
-  "time": 1798207768497,
+  "versionCode": 123,
+  "versionName": "27.85",
+  "size": 5491936,
+  "sha256": "25d82fe39c9a1a7485edd67f851af69f7f287f6d764aa74028b7d38725d1ea1e",
+  "note": "搜索弹窗放大时键盘自动填满；后台端口/密码数字键盘缩小，点击键盘外区域自动收起",
+  "time": 1798209279187,
   "apkUrl": "https://raw.githubusercontent.com/dhgdt/familytv-update/main/familytv.apk"
 }
