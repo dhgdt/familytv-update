@@ -4,7 +4,7 @@
   "versionName": "27.85",
   "size": 5492092,
   "sha256": "6146e7c9ba40f3a585fb67562b3729c314f1a177cd14b790922d55bf1b139f7d",
-  "note": "搜索弹窗放大键盘自动填满；后台数字键盘缩小+点击外部收起；修复检查更新误报最新版，稍后更新下次开机提醒",
+  "note": "搜索弹窗放大键盘自动填满；后台数字键盘缩小+点击外部收起；修复检查更新误报最新版，稍后更新下次开机提醒--丁辉制作",
   "time": 1798210110907,
   "apkUrl": "https://raw.githubusercontent.com/dhgdt/familytv-update/main/familytv.apk"
 }
