@@ -1,10 +1,10 @@
 {
   "has": true,
-  "versionCode": 116,
-  "versionName": "27.78iptvde-100",
-  "size": 5487084,
-  "sha256": "1545573ea914d1488f5f07461f0a4c4dded283770f46d638b9ecca115f98e568",
-  "note": "大家好，我是丁辉。这是测试隐藏升级推送、局域网发现、手动检查更新、更新弹窗优化",
-  "time": 1798180683000,
+  "versionCode": 117,
+  "versionName": "27.79",
+  "size": 5487112,
+  "sha256": "55c6321f4f7230453e4bd34789fed625af8c8040401ff8b63b58af945f3a4c5c",
+  "note": "推送更新功能，这是测试数据，期待成功！",
+  "time": 1798183868918,
   "apkUrl": "https://cdn.jsdelivr.net/gh/dhgdt/familytv-update@main/familytv.apk"
 }
