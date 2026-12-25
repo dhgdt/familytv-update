@@ -1,10 +1,10 @@
 {
   "has": true,
-  "versionCode": 120,
-  "versionName": "27.82",
-  "size": 5491680,
-  "sha256": "2d7c0e8943cccd46a573f595581766a42b0842fb9339269899af735e2245ef84",
-  "note": "小姨，这次更新视频源，增加更新进度！",
-  "time": 1798197727331,
-  "apkUrl": "https://cdn.jsdelivr.net/gh/dhgdt/familytv-update@main/familytv.apk"
+  "versionCode": 122,
+  "versionName": "27.84",
+  "size": 5491832,
+  "sha256": "ed19e2221a00dbca2256630d24fc9aae6a96b87c482e6e927c28a8cc49db6112",
+  "note": "更新推送问题，丁辉制作",
+  "time": 1798207768497,
+  "apkUrl": "https://raw.githubusercontent.com/dhgdt/familytv-update/main/familytv.apk"
 }
