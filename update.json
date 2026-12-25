@@ -1,10 +1,10 @@
 {
   "has": true,
-  "versionCode": 123,
-  "versionName": "27.85",
-  "size": 5492092,
-  "sha256": "6146e7c9ba40f3a585fb67562b3729c314f1a177cd14b790922d55bf1b139f7d",
-  "note": "搜索弹窗放大键盘自动填满；后台数字键盘缩小+点击外部收起；修复检查更新误报最新版，稍后更新下次开机提醒--丁辉制作",
-  "time": 1798210110907,
+  "versionCode": 125,
+  "versionName": "27.87",
+  "size": 5494032,
+  "sha256": "abcb9e6e7b9c2b8b4edf3e89e3f44c74728bc282d2cf5f2cdb30d4be4009a539",
+  "note": "更新链路优先raw/ghproxy降权jsDelivr旧缓存；下载失败加重试按钮；后台无密码安全提示与一键生成密码；内置兜底源https加固",
+  "time": 1798213459628,
   "apkUrl": "https://raw.githubusercontent.com/dhgdt/familytv-update/main/familytv.apk"
 }
